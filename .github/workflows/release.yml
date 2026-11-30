@@ -23,7 +23,7 @@ jobs:
         fetch-depth: 0
         persist-credentials: false
     - name: Set up Ruby
-      uses: ruby/setup-ruby@20eb24b0d509e2b9ed9b6d42ddfeb992915e0564 # v1.341.0
+      uses: ruby/setup-ruby@78c62f2208e480ce3d5ae4dfd9b9e181acf48b63 # v1.344.0
       with:
         ruby-version: '3.3'
     - name: Check the tag matches VERSION, is on main and has a CHANGELOG entry
@@ -65,11 +65,11 @@ jobs:
       with:
         persist-credentials: false
     - name: Set up Ruby
-      uses: ruby/setup-ruby@20eb24b0d509e2b9ed9b6d42ddfeb992915e0564 # v1.341.0
+      uses: ruby/setup-ruby@78c62f2208e480ce3d5ae4dfd9b9e181acf48b63 # v1.344.0
       with:
         ruby-version: '3.3'
     - name: Configure trusted publishing credentials
-      uses: rubygems/configure-rubygems-credentials@dc5a8d8553e6ee01fc26761a49e99e733d17954a # v2.1.0
+      uses: rubygems/configure-rubygems-credentials@c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f # v2.2.0
     - name: Build and push the gem
       run: |
         gem build fastlane-plugin-shorebird.gemspec --output release.gem
